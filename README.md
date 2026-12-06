@@ -26,6 +26,9 @@ pip install -r requirements.
 ```
 
 
+<<<<<<< HEAD
 
 
 
+=======
+>>>>>>> 4a7ac335df49da0f422299ae13d2477896353fb4
